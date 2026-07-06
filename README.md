@@ -15,3 +15,16 @@ document.getElementById("id").textContent = "value";
 - Template literal ব্যবহার করে variable বসানো যায়, যেমন: ${variableName}
 
 Real example: Profile card এ নাম, বয়স, স্কিল দেখানো হয়েছে এই পদ্ধতিতে
+
+## 📌 Arithmetic Operators
+
+- `+` যোগ, `-` বিয়োগ, `*` গুণ, `/` ভাগ, `%` ভাগশেষ, `**` পাওয়ার
+- Compound Operators (শর্টকাট): `+=`, `-=`, `*=`, `/=`, `%=`, `**=`
+  - উদাহরণ: `count += 1` মানে `count = count + 1`
+- Increment/Decrement: `++` (১ বাড়ানো), `--` (১ কমানো)
+  - শুধু ১ বাড়ানো/কমানোর জন্যই কাজ করে
+- Precedence (হিসাবের ক্রম): `()` → `**` → `* / %` → `+ -`
+  - একাধিক operator থাকলে সবসময় `()` দিয়ে স্পষ্ট করে লেখা ভালো practice
+
+Real example: Shopping cart এ Price × Quantity দিয়ে total বের করা,
+Age calculator এ current year - birth year করে বয়স বের করা
